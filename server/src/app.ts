@@ -10,6 +10,9 @@ import { authRouter } from './routes/auth.js';
 import { publicRouter } from './routes/public.js';
 import { adminRouter } from './routes/admin.js';
 
+
+
+//123
 export function createApp() {
   const app = express();
   app.set('trust proxy', 1);
